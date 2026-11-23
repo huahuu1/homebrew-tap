@@ -1,6 +1,6 @@
 cask "databaseplus" do
-  version "1.0"
-  sha256 "92a7b22ce5d402f9e16489b29b3522c3ccc2c7af5d922d8fc61b269d904615b6"
+  version "1.1"
+  sha256 "3f51330eb69c66fd33d656e9cfd9a9971578a9cf78dd4db503493112b9e4a466"
 
   url "https://github.com/huahuu1/DatabasePlus/releases/download/v#{version}/DatabasePlus-#{version}.dmg"
   name "DatabasePlus"
