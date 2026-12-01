@@ -1,6 +1,6 @@
 cask "mactidy" do
-  version "1.0"
-  sha256 "8261b2f508614b52ee250d3f5a706ad38603a643163258564c6ac34a2ec71ba2"
+  version "1.0.1"
+  sha256 "a8b754764e64e10057b63bf8ec257c95a6ba8791a54c8bdd20802f62773081e0"
 
   url "https://github.com/huahuu1/MacTidy/releases/download/v#{version}/MacTidy-#{version}.dmg"
   name "MacTidy"
